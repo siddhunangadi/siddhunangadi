@@ -33,18 +33,6 @@ Practice a job interview out loud using your resume and a job description.
 
 [Live demo](https://d26nujzw03owfm.cloudfront.net/) · [Source code](https://github.com/siddhunangadi/voice-mock-interview-agent)
 
-### 📄 HR Knowledge Assistant
-
-Upload HR-policy PDFs and ask questions in plain language.
-
-- Answers come with the **supporting document and page references**
-- **Hybrid search:** semantic search + BM25 keyword search, with reranking
-- Cut average search time from **263 ms to 73 ms (72.3% faster)** on 32 test questions, with the same search quality
-
-**Built with:** Python · FastAPI · Gemini · Supabase · AWS
-
-[Live demo](https://d15irokaqyi89p.cloudfront.net/) · [Source code](https://github.com/siddhunangadi/rag-system)
-
 ## 💻 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
