@@ -1,41 +1,52 @@
 # Hi, I'm Siddhu N Angadi
 
-Computer Science Engineering graduate (2026) from Nitte Meenakshi Institute of Technology, Bengaluru. I build Python backend and AI applications and deploy them on AWS.
-
-My recent work focuses on AI voice interviews, answering questions from documents, and keeping application progress safe when requests fail.
+- 🎓 Computer Science Engineering graduate (2026), Nitte Meenakshi Institute of Technology, Bengaluru
+- 🛠️ I build **Python backends and AI applications** and deploy them on **AWS**
+- 🔍 Focus areas: **AI voice interviews**, **RAG / document Q&A**, and **reliable APIs** that don't lose user progress
 
 ## Featured projects
 
-### AI Interviewer
+### 🎙️ AI Interviewer
 
-Runs first-round job interviews on its own. A recruiter creates a job with a weighted scoring checklist and sends each candidate a private, one-time link. The candidate talks to an AI interviewer out loud; it has already read their resume and GitHub, so it asks about their own work. The recruiter's dashboard then shows an overall score, a 0–10 score for each checklist item with the exact words that earned it, strengths and weaknesses, the full recording, and the transcript.
+AI runs the first-round job interview by voice and scores the candidate.
 
-**Built with:** Python, FastAPI, OpenAI Realtime, Gemini, Supabase, and plain HTML, CSS, and JavaScript.
+- Recruiter creates a job with a **weighted scoring checklist** (e.g. System design 40%, Python 30%)
+- Each candidate gets a **private, one-time link** that expires in 7 days; no account needed
+- The AI has **read the candidate's resume and GitHub**, so it asks about their own projects
+- Dashboard shows an **overall score out of 100**, a **0–10 score per checklist item** with the exact quotes that earned it, strengths and weaknesses, the **recording** and the **transcript**
 
-[Watch the 46-second video](https://github.com/siddhunangadi/ai-interviewer/blob/main/video/ai-interviewer.mp4) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
+**Built with:** Python · FastAPI · OpenAI Realtime · Gemini · Supabase · HTML/CSS/JavaScript
 
-### Voice Mock Interview Agent
+[▶ Watch the 46-second video](https://github.com/siddhunangadi/ai-interviewer/blob/main/video/ai-interviewer.mp4) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
 
-Practice a job interview out loud using your resume and a job description. The interviewer asks tailored questions and follow-ups, then provides topic scores, strengths, and areas to improve. Saved progress and retry handling help preserve answers when AI requests fail.
+### 🗣️ Voice Mock Interview Agent
 
-**Built with:** Python, FastAPI, Gemini, Vapi, Supabase, and AWS.
+Practice a job interview out loud using your resume and a job description.
+
+- Asks **tailored questions and follow-ups** based on the resume and job description
+- Gives **topic scores, strengths, and areas to improve** at the end
+- **Saved progress and retry handling** keep answers safe when AI requests fail
+
+**Built with:** Python · FastAPI · Gemini · Vapi · Supabase · AWS
 
 [Live demo](https://d26nujzw03owfm.cloudfront.net/) · [Source code](https://github.com/siddhunangadi/voice-mock-interview-agent)
 
-### HR Knowledge Assistant
+### 📄 HR Knowledge Assistant
 
-Upload HR-policy PDFs and ask questions in everyday language. The application finds relevant passages, generates an answer, and shows the supporting document and page references. It combines semantic search and BM25 keyword search with reranking.
+Upload HR-policy PDFs and ask questions in plain language.
 
-Local tests on 32 sample questions reduced average policy-search time from **263 ms to 73 ms (72.3%)** while maintaining search quality.
+- Answers come with the **supporting document and page references**
+- **Hybrid search:** semantic search + BM25 keyword search, with reranking
+- Cut average search time from **263 ms to 73 ms (72.3% faster)** on 32 test questions, with the same search quality
 
-**Built with:** Python, FastAPI, Gemini, Supabase, and AWS.
+**Built with:** Python · FastAPI · Gemini · Supabase · AWS
 
 [Live demo](https://d15irokaqyi89p.cloudfront.net/) · [Source code](https://github.com/siddhunangadi/rag-system)
 
 ## Skills
 
-- **Backend:** Python, SQL, FastAPI, REST APIs, and Pydantic.
-- **AI and search:** LLM integration, realtime voice AI, RAG, vector embeddings, BM25, hybrid retrieval, and reranking.
-- **Cloud and reliability:** AWS, CloudFront, Elastic Beanstalk, Supabase, saved progress, and retry handling.
+- **Backend:** Python, SQL, FastAPI, REST APIs, Pydantic
+- **AI and search:** LLM integration, realtime voice AI, RAG, vector embeddings, BM25, hybrid retrieval, reranking
+- **Cloud and reliability:** AWS (CloudFront, Elastic Beanstalk), Supabase, saved progress, retry handling
 
 [Connect on LinkedIn](https://www.linkedin.com/in/siddhu-n-angadi/)
