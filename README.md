@@ -19,7 +19,7 @@ AI runs the first-round job interview by voice and scores the candidate.
 
 **Built with:** Python · FastAPI · OpenAI Realtime · Gemini · Supabase · HTML/CSS/JavaScript
 
-[📖 README](https://github.com/siddhunangadi/ai-interviewer#readme) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
+[Live demo](https://65-0-137-113.sslip.io) · [📖 README](https://github.com/siddhunangadi/ai-interviewer#readme) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
 
 ### 📄 Hybrid RAG
 
