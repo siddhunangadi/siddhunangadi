@@ -25,7 +25,8 @@ AI runs the first-round job interview by voice and scores the candidate.
 
 Ask questions about your documents and get answers you can check: each one points to the exact passage and page it came from.
 
-- **Hybrid search:** vector search (pgvector) + BM25 keyword search, merged and reranked by an LLM
+- **Hybrid search:** vector search (pgvector) finds passages by meaning, BM25 finds exact terms like error codes, and **Reciprocal Rank Fusion (RRF)** merges the two lists
+- **LLM reranking** of the top 15 puts the right passage first **90.1%** of the time, up from **65.8%** with RRF alone (+24.3 points)
 - Finds the right passage in the top 5 for **97.0%** of 222 benchmark questions; **93.1%** of answers are correct
 - Says **"I don't know"** instead of guessing: refused all **20/20** questions the documents can't answer
 - **Built for teams:** private libraries, hashed API keys and daily spending caps, at about **$0.0006 per question**
