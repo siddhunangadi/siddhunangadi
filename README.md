@@ -21,6 +21,19 @@ AI runs the first-round job interview by voice and scores the candidate.
 
 [▶ Watch the 46-second video](https://github.com/siddhunangadi/ai-interviewer/blob/main/video/ai-interviewer.mp4) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
 
+### 📄 Hybrid RAG
+
+Ask questions about your documents and get answers you can check: each one points to the exact passage and page it came from.
+
+- **Hybrid search:** vector search (pgvector) + BM25 keyword search, merged and reranked by an LLM
+- Finds the right passage in the top 5 for **97.0%** of 222 benchmark questions; **93.1%** of answers are correct
+- Says **"I don't know"** instead of guessing: refused all **20/20** questions the documents can't answer
+- **Built for teams:** private libraries, hashed API keys and daily spending caps, at about **$0.0006 per question**
+
+**Built with:** Python · FastAPI · PostgreSQL (pgvector) · OpenAI · LangSmith · Docker · AWS
+
+[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [▶ Watch the 1-minute video](https://github.com/siddhunangadi/hybrid-rag/blob/main/assets/launch.mp4) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
+
 ## 💻 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
