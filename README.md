@@ -19,7 +19,7 @@ AI runs the first-round job interview by voice and scores the candidate.
 
 **Built with:** Python · FastAPI · OpenAI Realtime · Gemini · Supabase · HTML/CSS/JavaScript
 
-[▶ Watch the 46-second video](https://github.com/siddhunangadi/ai-interviewer/blob/main/video/ai-interviewer.mp4) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
+[📖 README](https://github.com/siddhunangadi/ai-interviewer#readme) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
 
 ### 📄 Hybrid RAG
 
@@ -33,7 +33,7 @@ Ask questions about your documents and get answers you can check: each one point
 
 **Built with:** Python · FastAPI · PostgreSQL (pgvector) · OpenAI · LangSmith · Docker · AWS
 
-[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [▶ Watch the 1-minute video](https://github.com/siddhunangadi/hybrid-rag/blob/main/assets/launch.mp4) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
+[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [📖 README](https://github.com/siddhunangadi/hybrid-rag#readme) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
 
 ## 💻 Tech stack
 
