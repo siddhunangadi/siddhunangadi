@@ -10,17 +10,17 @@
 
 ### 🔎 Hybrid RAG
 
-Ask questions about your documents and get short answers with the exact source.
+Ask questions about your documents and get answers you can check: each one points to the exact passage and page it came from.
 
-- **Every answer is cited:** numbered citations point to the passage and page; an answer without a valid citation is thrown away
-- **Says "I don't know"** when the documents don't contain the answer, instead of guessing
-- **Hybrid search:** vector (pgvector) + BM25 keyword search, then reranking with gpt-4o-mini
-- **Tested on 222 tricky questions:** **97.0%** find the exact passage (top 5), **93.1%** answered correctly, refuses **20/20** unanswerable questions
-- **Multi-tenant:** a private library, API keys and spending caps per team, about **$0.0006 per question**
+- **Hybrid search:** vector search (pgvector) finds passages by meaning, BM25 finds exact terms like error codes, and **Reciprocal Rank Fusion (RRF)** merges the two lists
+- **LLM reranking** of the top 15 puts the right passage first **90.1%** of the time, up from **65.8%** with RRF alone (+24.3 points)
+- Finds the right passage in the top 5 for **97.0%** of 222 benchmark questions; **93.1%** of answers are correct
+- Says **"I don't know"** instead of guessing: refused all **20/20** questions the documents can't answer
+- **Built for teams:** private libraries, hashed API keys and daily spending caps, at about **$0.0006 per question**
 
-**Built with:** Python · OpenAI · pgvector · BM25 · LangSmith evals
+**Built with:** Python · FastAPI · PostgreSQL (pgvector) · OpenAI · LangSmith · Docker · AWS
 
-[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
+[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [📖 README](https://github.com/siddhunangadi/hybrid-rag#readme) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
 
 ### 🎙️ AI Interviewer
 
@@ -34,20 +34,6 @@ AI runs the first-round job interview by voice and scores the candidate.
 **Built with:** Python · FastAPI · OpenAI Realtime · Gemini · Supabase · HTML/CSS/JavaScript
 
 [Live demo](https://65-0-137-113.sslip.io) · [📖 README](https://github.com/siddhunangadi/ai-interviewer#readme) · [Source code](https://github.com/siddhunangadi/ai-interviewer)
-
-### 📄 Hybrid RAG
-
-Ask questions about your documents and get answers you can check: each one points to the exact passage and page it came from.
-
-- **Hybrid search:** vector search (pgvector) finds passages by meaning, BM25 finds exact terms like error codes, and **Reciprocal Rank Fusion (RRF)** merges the two lists
-- **LLM reranking** of the top 15 puts the right passage first **90.1%** of the time, up from **65.8%** with RRF alone (+24.3 points)
-- Finds the right passage in the top 5 for **97.0%** of 222 benchmark questions; **93.1%** of answers are correct
-- Says **"I don't know"** instead of guessing: refused all **20/20** questions the documents can't answer
-- **Built for teams:** private libraries, hashed API keys and daily spending caps, at about **$0.0006 per question**
-
-**Built with:** Python · FastAPI · PostgreSQL (pgvector) · OpenAI · LangSmith · Docker · AWS
-
-[Live demo](https://d25j2aj2tgz1v.cloudfront.net) · [📖 README](https://github.com/siddhunangadi/hybrid-rag#readme) · [Source code](https://github.com/siddhunangadi/hybrid-rag)
 
 ## 💻 Tech stack
 
